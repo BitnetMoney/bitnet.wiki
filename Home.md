@@ -17,7 +17,7 @@ You can, but given the current difficulty you probably will not be able to gener
 
 ## Table of Contents
 
-### Running Bitnet
-
-- [Running a Node](/BitnetMoney/bitnet/wiki/Run-a-Node)  
+- [Building From Source](/BitnetMoney/bitnet/wiki/Wallet-Setup)  
 - [Mining Bitnet](/BitnetMoney/bitnet/wiki/Mining-Bitnet)  
+- [Running a Node](/BitnetMoney/bitnet/wiki/Run-a-Node)  
+- [Wallet Setup](/BitnetMoney/bitnet/wiki/Wallet-Setup)  
