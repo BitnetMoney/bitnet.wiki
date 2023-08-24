@@ -1,5 +1,5 @@
 # Welcome to Bitnet Wiki
-If you want to contribute writing Bitnet's documentation, please feel free to do so by **[opening a new issue](/BitnetMoney/bitnet/issues/new)**. If you want your contribution to remain anonymous, you can email it to masayoshikob@gmail.com and it will be posted under @masayoshik handle.
+If you want to contribute with writing Bitnet's documentation, please feel free to do so by **[opening a new issue](/BitnetMoney/bitnet/issues/new)**. If you want your contribution to remain anonymous, you can email it to masayoshikob@gmail.com and it will be posted under @masayoshikob's handle. The main documentation will be written in English, and will then be translated to other languages. Therefore, if you're submitting content that doesn't exist yet, it needs to be in English.
 
 ## F.A.Q.
 
