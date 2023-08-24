@@ -1,9 +1,9 @@
 🔎 Explore, Mine, Use:
 
-[Paper](https://bitnet.money/d/bitnet.pdf)  
-[Wallets](https://bitnet.money/wallets)  
-[Mining Pools](https://bitnet.money/mining-pools)
-[Exchanges](https://bitnet.money/buy)
+-[Paper](https://bitnet.money/d/bitnet.pdf)  
+-[Wallets](https://bitnet.money/wallets)  
+-[Mining Pools](https://bitnet.money/mining-pools)  
+-[Exchanges](https://bitnet.money/buy)
 
 🔗 Useful Links:
 
