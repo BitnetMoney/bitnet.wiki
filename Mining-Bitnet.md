@@ -22,7 +22,7 @@ miner.setExtra('yourtaghere')
 ```
 
 ## GPU Mining
-To mine with your GPU, it is recommended you set your wallet address directly on the starting script. You can do it by modifying `Bitnet.cmd` (on Windows) or `bitnet.node.sh` (on Linux/MacOS) with any text editor, and editing the flag `--miner.etherbase 0x0000000000000000000000000000000000000000` replacing the `0x0` address with your own wallet address.
+To mine with your GPU, you need to set your wallet address directly on the starting script. You can do it by modifying `Bitnet.cmd` (on Windows) or `Bitnet.sh` (on Linux/MacOS) with any text editor, and editing the flag `--miner.etherbase 0x0000000000000000000000000000000000000000` replacing the `0x0` address with your own wallet address.
 
 With your node running, start the GPU mining script by double-clicking on it or running it via the terminal. On Windows devices the batch file script to run the GPU miner is named `BitnetGPUMiner.cmd` and on Unix devices, `BitnetGPUMiner.sh`.
 
