@@ -1,6 +1,6 @@
 You can use the **Pages** menu above ☝ to navigate the Wiki files.
 
-🤓 Geek Stats & Info:
+🤓 **Geek Stats & Info:**
 
 **Block Reward:** 1  
 **Uncle Reward:** 0.875 1st / 0.75 2nd / 0.25 3rd  
@@ -11,7 +11,7 @@ You can use the **Pages** menu above ☝ to navigate the Wiki files.
 **Target Block Time:** 15s  
 **Smart Contracts Support:** Yes  
 
-🌐 Connect:
+🌐 **Connect:**
 
 **Network Name:** Bitnet  
 **RPC URL:** https://rpc.bitnet.money/  
@@ -19,14 +19,14 @@ You can use the **Pages** menu above ☝ to navigate the Wiki files.
 **Currency Symbol:** BTN  
 **Block Explorer URL:** https://btnscan.com/  
 
-🔎 Explore, Mine, Use:
+🔎 **Explore, Mine, Use:**
 
 - [Paper](https://bitnet.money/d/bitnet.pdf)
 - [Wallets](https://bitnet.money/wallets)
 - [Mining Pools](https://bitnet.money/mining-pools)
 - [Exchanges](https://bitnet.money/buy)
 
-🔗 Useful Links:
+🔗 **Useful Links:**
 
 - [Website](https://bitnet.money/)
 - [Forum](https://bitnet.money/forum)
