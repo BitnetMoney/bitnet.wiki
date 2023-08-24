@@ -12,4 +12,5 @@ The process of adding Bitnet to your wallet provider may vary depending on the p
 - **Currency Symbol:** BTN
 
 *Note that for `localhost`  connections you will use `http` instead of `https`.*
+
 There is a list of public RPC endpoints that you can check by **[clicking here](plists/prpcs.md)**.
