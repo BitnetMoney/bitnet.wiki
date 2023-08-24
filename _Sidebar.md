@@ -1,3 +1,24 @@
+You can use the **Pages** menu above ☝ to navigate the Wiki files.
+
+🤓 Geek Stats & Info:
+
+**Block Reward:** 1
+**Uncle Reward:** 0.875 1st / 0.75 2nd / 0.25 3rd
+**Pre-mined Coins:** No
+**Total Supply:** ∞
+**Consensus:** Proof of Work
+**Algorithm:** Ethash
+**Target Block Time:** 15s
+**Smart Contracts Support:** Yes
+
+🌐 Connect:
+
+**Network Name:** Bitnet
+**RPC URL:** https://rpc.bitnet.money/
+**Chain ID:** 210
+**Currency Symbol:** BTN
+**Block Explorer URL:** https://btnscan.com/
+
 🔎 Explore, Mine, Use:
 
 - [Paper](https://bitnet.money/d/bitnet.pdf)
