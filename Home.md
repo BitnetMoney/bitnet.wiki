@@ -5,5 +5,5 @@ If you want to contribute writing Bitnet's documentation, please feel free to su
 
 ### Running Bitnet
 
-- [Running a Node](/BitnetMoney/bitnet/wiki/run-a-node)  
-- [Mining Bitnet](/BitnetMoney/bitnet/wiki/mining-bitnet)  
+- [Running a Node](/BitnetMoney/bitnet/wiki/Run-a-Node)  
+- [Mining Bitnet](/BitnetMoney/bitnet/wiki/Mining-Bitnet)  
