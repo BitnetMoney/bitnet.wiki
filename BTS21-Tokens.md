@@ -6,6 +6,7 @@ BTS21 is an extension of the BTS20 token standard with additional functionalitie
 
 - [Introduction](#introduction)
 - [Key Differences from BTS20](#key-differences-from-bts20)
+- [Enhanced Security with ReentrancyGuard and Ownable](#enhanced-security-with-reentrancyguard-and-ownable)
 - [New Standard Functionalities](#new-standard-functionalities)
   - [Freeze Account Functionality](#freeze-account-functionality)
   - [Oracle Price Variable](#oracle-price-variable)
@@ -27,6 +28,14 @@ The BTS21 token standard is an improvement over the existing BTS20 standard, des
 3. **Oracle Management:** BTS21 introduces the ability to add and remove oracle addresses, allowing designated oracles to manage the `oraclePrice` variable.
 
 4. **Ownership Transfer and Renouncement:** The new standard offers functions for transferring ownership and renouncing ownership of the token contract, giving the original deployer greater control over the contract's future management.
+
+## Enhanced Security with ReentrancyGuard and Ownable
+
+BTS21 is designed with enhanced security in mind. It incorporates the ReentrancyGuard and Ownable functionalities directly, providing a solid foundation to protect against reentrancy attacks and to manage contract ownership securely. This makes BTS21 more robust compared to both the traditional ERC20 and BTS20 standards.
+
+ReentrancyGuard prevents reentrancy attacks, where malicious actors repeatedly call a contract's function before the previous invocations are completed. This prevents attackers from taking advantage of recursive calls and ensures that functions complete before new ones are invoked.
+
+Ownable ensures that the contract's ownership is well-defined and controlled. It allows the contract owner to perform administrative tasks and secure functions while transferring or renouncing ownership when needed. This provides a level of control and accountability crucial for decentralized applications.
 
 ## New Standard Functionalities
 
@@ -74,17 +83,17 @@ To import and utilize the BTS21 token standard in your smart contracts, follow t
 
 1. In your contract file, use the following import statement to access the BTS21 standard:
 
-   ```solidity
+```solidity
    import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/bts21/bts21.sol";
-   ```
+```
 
 2. Inherit from the BTS21 contract in your contract's inheritance list:
 
-   ```solidity
+```solidity
    contract MyToken is BTS21 {
        // Your contract's code here
    }
-   ```
+```
 
 3. You can now use the functionalities provided by the BTS21 standard within your contract.
 
