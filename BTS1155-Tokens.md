@@ -13,7 +13,7 @@ To create your own BTS1155 token, you'll need to write a smart contract using So
 Here's a simplified example of a BTS1155 token contract:
 
 ```solidity
-pragma solidity ^0.8.0;
+pragma solidity ^0.8.18;
 
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts1155/bts1155.sol";
 
