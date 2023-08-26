@@ -1,5 +1,3 @@
-## Bitnet Token Standard 20 (BTS20): Decentralized Tokens on Bitnet
-
 ### What is BTS20?
 BTS20 (Bitnet Token Standard 20) is a token standard on Bitnet, inspired by the ERC20 standard. It allows you to create and manage your own decentralized tokens with various properties and functionalities on the Bitnet blockchain.
 
