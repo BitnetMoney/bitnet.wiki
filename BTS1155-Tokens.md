@@ -1,5 +1,3 @@
-## Bitnet Token Standard 1155 (BTS1155): Multi-Fungible Tokens (MFTs) on Bitnet
-
 ### What is BTS1155?
 BTS1155 (Bitnet Token Standard 1155) is a token standard on Bitnet designed for creating and managing multi-fungible tokens (MFTs). MFTs are tokens that can represent multiple instances of fungible assets within a single smart contract.
 
