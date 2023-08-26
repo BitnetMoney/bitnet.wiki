@@ -15,6 +15,7 @@ The Bitnet Token Standard 21 (BTS21) contract is an extension of the Bitnet Toke
    - `_owner`: Address of the contract owner.
    - `_notEntered`: State variable to prevent reentrant calls.
    - `_freezeEnabled`: State variable to enable/disable account freezing.
+   - `enableFreezeOnDeployment`: Parameter to enable or disable account freezing on deployment.
 
 2. **Events:**
    - `Transfer`: Fired when tokens are transferred.
@@ -32,6 +33,7 @@ The Bitnet Token Standard 21 (BTS21) contract is an extension of the Bitnet Toke
    - Initializes the token with an initial supply and default freeze state.
    - `_owner` is set to the deployer's address.
    - `_freezeEnabled` is set to enable or disable freezing on deployment.
+   - `enableFreezeOnDeployment` is used to determine whether account freezing is enabled or not.
 
 5. **Owner Management Functions:**
    - `owner()`: Returns the contract owner's address.
