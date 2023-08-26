@@ -9,22 +9,24 @@
 2. Click the "+" button to create a new file named `MyToken.sol`.
 3. Copy and paste the following code into the file:
 
-```solidity
+```
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.0;
+pragma solidity ^0.8.18;
 
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+// Import the BTS20 standard from Bitnet's GitHub repository
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts20/bts20.sol";
 
-contract MyToken is ERC20 {
-    constructor() ERC20("MyToken", "MTK") {
-        _mint(msg.sender, 1000000 * 10 ** decimals());
+contract MyToken is BTS20 {
+    constructor() BTS20("MyToken", "MTK", 18, 1000000) {
+        // Mint initial supply to the deployer
+        _mint(msg.sender, 1000000 * 10 ** uint256(decimals()));
     }
 }
 ```
 
 ### Step 2: Compile and Deploy
 1. Click the "Solidity Compiler" tab on the left.
-2. Select "0.8.0" from the "Compiler" dropdown.
+2. Select "0.8.18" from the "Compiler" dropdown.
 3. Click the "Compile MyToken.sol" button.
 
 ### Step 3: Deploy to Bitnet
@@ -37,4 +39,4 @@ contract MyToken is ERC20 {
 1. After deployment, you'll see your contract details.
 2. You can now interact with your token using the provided functions.
 
-Great job! You've deployed a token on Bitnet using Remix. Remember to test your contract and explore Bitnet's resources for more details.
+Congratulations! You've successfully deployed a token based on the BTS20 standard on Bitnet using Remix. Make sure to test your contract and explore Bitnet's resources for more information.
