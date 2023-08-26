@@ -1,5 +1,3 @@
-## Bitnet Token Standard 721 (BTS721): Non-Fungible Tokens (NFTs) on Bitnet
-
 ### What is BTS721?
 BTS721 (Bitnet Token Standard 721) is a token standard on Bitnet designed for creating and managing non-fungible tokens (NFTs). NFTs are unique digital assets that represent ownership of digital or physical items.
 
