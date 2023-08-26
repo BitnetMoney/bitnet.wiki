@@ -14,7 +14,7 @@ To create your own BTS721 token, you'll need to write a smart contract using Sol
 
 Here's a simplified example of a BTS721 token contract:
 
-```
+```solidity
 pragma solidity ^0.8.0;
 
 import "@bitnet/contracts/BTS721.sol";
