@@ -1,8 +1,8 @@
-The BTS21 token standard is an extension of the BTS20 standard with enhanced functionalities for increased security, control, and interoperability within the Ethereum ecosystem. This guide will walk you through the steps to implement the BTS21 standard using an example contract.
+The BTS21 token standard is an extension of the BTS20 standard with enhanced functionalities for increased security, control, and interoperability within the Bitnet and other EVM ecosystems. This guide will walk you through the steps to implement the BTS21 standard using an example contract.
 
 ## Prerequisites
 
-- Basic understanding of Ethereum smart contracts
+- Basic understanding of smart contracts
 - Remix IDE or other Solidity development environment
 
 ## Step 1: Create a New Contract
@@ -51,7 +51,7 @@ contract MyMintableToken is BTS21 {
 ## Step 4: Compile and Deploy
 
 1. Compile your contract to ensure there are no syntax errors.
-2. Deploy your contract using your preferred Ethereum wallet or development environment.
+2. Deploy your contract using your preferred wallet or development environment.
 
 ## Step 5: Interact with Your Mintable Token
 
