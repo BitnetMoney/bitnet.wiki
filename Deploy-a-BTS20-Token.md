@@ -9,7 +9,7 @@
 2. Click the "+" button to create a new file named `MyToken.sol`.
 3. Copy and paste the following code into the file:
 
-```sol
+```solidity
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.0;
 
