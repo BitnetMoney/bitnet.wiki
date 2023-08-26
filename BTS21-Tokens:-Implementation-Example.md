@@ -1,5 +1,3 @@
-# Implementing the BTS21 Token Standard
-
 The BTS21 token standard is an extension of the BTS20 standard with enhanced functionalities for increased security, control, and interoperability within the Ethereum ecosystem. This guide will walk you through the steps to implement the BTS21 standard using an example contract.
 
 ## Prerequisites
