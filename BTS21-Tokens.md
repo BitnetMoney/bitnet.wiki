@@ -1,4 +1,4 @@
-BTS21 is an extension of the BTS20 token standard with additional functionalities aimed at enhancing security, control, and interoperability within the Ethereum ecosystem. This standard provides a set of guidelines for creating and interacting with BTS21-compliant tokens.
+BTS21 is an extension of the BTS20 token standard with additional functionalities aimed at enhancing security, control, and interoperability within the Bitnet ecosystem. This standard provides a set of guidelines for creating and interacting with BTS21-compliant tokens.
 
 ## Table of Contents
 
@@ -97,4 +97,4 @@ To import and utilize the BTS21 token standard in your smart contracts, follow t
 
 ## Conclusion
 
-The BTS21 token standard enhances the capabilities of the BTS20 standard by introducing new functionalities that improve security, control, and integration possibilities for tokens in the Ethereum ecosystem. Developers can seamlessly integrate these features into their projects to create more robust and versatile decentralized applications.
+The BTS21 token standard enhances the capabilities of the BTS20 standard by introducing new functionalities that improve security, control, and integration possibilities for tokens in the Bitnet ecosystem. Developers can seamlessly integrate these features into their projects to create more robust and versatile decentralized applications.
