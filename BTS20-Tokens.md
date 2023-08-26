@@ -18,7 +18,7 @@ Here's a simple example of a BTS20 token contract:
 ```solidity
 pragma solidity ^0.8.0;
 
-import "@bitnet/contracts/BTS20.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts20/bts20.sol";
 
 contract MyBTS20Token is BTS20 {
     constructor() BTS20("MyToken", "MTK", 18, 1000000 * 10 ** uint256(18)) {
