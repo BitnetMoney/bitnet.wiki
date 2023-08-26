@@ -1,5 +1,3 @@
-## Tutorial: Deploying a Token on Bitnet using Remix
-
 ### Prerequisites
 - Basic understanding of tokens and blockchain
 - [Remix](https://remix.ethereum.org/)
