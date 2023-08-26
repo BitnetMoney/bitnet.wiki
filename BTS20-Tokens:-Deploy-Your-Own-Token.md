@@ -1,6 +1,6 @@
 ### Prerequisites
 - Basic understanding of tokens and blockchain
-- [Remix](https://remix.ethereum.org/)
+- [Remix 🔗](https://remix.ethereum.org/)
 
 ### Step 1: Create Your Token Contract
 1. Go to Remix using the provided link.
