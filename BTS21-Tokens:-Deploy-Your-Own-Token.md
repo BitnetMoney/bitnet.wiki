@@ -14,8 +14,8 @@ pragma solidity ^0.8.18;
 // Import the BTS21 standard from Bitnet's GitHub repository
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts21/bts21.sol";
 
-contract MemePepe is BTS21 {
-    constructor() BTS21("MemePepe", "MPEPE", 18, 1000000) {
+contract MyToken is BTS21 {
+    constructor() BTS21("MyToken", "TOKEN", 18, 1000000) {
         // Mint initial supply to the deployer
         _mint(msg.sender, 1000000 * 10 ** 18); // Assuming 18 decimals
     }
