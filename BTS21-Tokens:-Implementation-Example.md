@@ -25,7 +25,7 @@ import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/bts21/b
 ```solidity
 // SPDX-License-Identifier: MIT
 
-pragma solidity ^0.8.18;
+pragma solidity ^0.8.21;
 
 // Import the BTS21 standard from Bitnet's GitHub repository
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/bts21/bts21.sol";
