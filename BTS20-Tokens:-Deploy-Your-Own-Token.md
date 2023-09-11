@@ -13,13 +13,6 @@ pragma solidity ^0.8.18;
 
 // Import the BTS20 standard from Bitnet's GitHub repository
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts20/bts20.sol";
-
-contract MyToken is BTS20 {
-    constructor() BTS20("MyToken", "MTK", 18, 1000000) {
-        // Mint initial supply to the deployer
-        _mint(msg.sender, 1000000 * 10 ** uint256(decimals()));
-    }
-}
 ```
 
 ### Step 2: Compile and Deploy
