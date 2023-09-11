@@ -31,14 +31,8 @@ pragma solidity ^0.8.18;
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/bts21/bts21.sol";
 
 contract MyMintableToken is BTS21 {
-    constructor(string memory name, string memory symbol, uint8 decimals, uint256 initialSupply)
-        BTS21(name, symbol, decimals, initialSupply)
-    {
-        // Mint initial supply to the deployer
-        _mint(msg.sender, initialSupply * 10 ** uint256(decimals));
-    }
 
-    // Custom minting function to allow further minting
+    // Custom minting function
     function mint(address account, uint256 amount) external onlyOwner {
         require(account != address(0), "BTS21: mint to the zero address");
         require(amount > 0, "BTS21: mint amount must be greater than zero");
