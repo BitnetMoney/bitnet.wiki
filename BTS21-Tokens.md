@@ -80,7 +80,7 @@ Inherit from the BTS21 contract in your contract's inheritance list:
 
 ```solidity
 contract MyToken is BTS21 {
-    // Your contract's code here
+    // Your contract code here
 }
 ```
 
