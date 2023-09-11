@@ -17,7 +17,7 @@ import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bt
 
 ### Step 2: Compile and Deploy
 1. Click the "Solidity Compiler" tab on the left.
-2. Select "0.8.21" from the "Compiler" dropdown.
+2. Select "0.8.18" from the "Compiler" dropdown.
 3. In "Advanced Configurations" enable optimization with 200 runs.
 4. Click the "Compile MyToken.sol" button.
 
