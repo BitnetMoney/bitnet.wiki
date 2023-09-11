@@ -14,18 +14,16 @@ To create your own BTS20 token, you'll need to write a smart contract using Soli
 Here's a simple example of a BTS20 token contract:
 
 ```solidity
-pragma solidity ^0.8.0;
+pragma solidity ^0.8.21;
 
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts20/bts20.sol";
 
 contract MyBTS20Token is BTS20 {
-    constructor() BTS20("MyToken", "MTK", 18, 1000000 * 10 ** uint256(18)) {
-        _mint(msg.sender, 1000000 * 10 ** uint256(18));
-    }
+    // your smart contract code here
 }
 ```
 
-In the above contract, we import the BTS20 library and create a new BTS20 token called "MyToken" (MTK) with 18 decimal places and a total supply of 1,000,000 tokens. Adjust these parameters as needed.
+In the above contract, we import the BTS20 library, which is ready for you to add any extra functions and code before deploying. You can also delete the `MyBTS20Token` segment and leave only the import in if you want to deploy a straight BTS20 token with no additional functions.
 
 ### Deploying Your BTS20 Token
 You can deploy your BTS20 token contract using Remix or other development tools compatible with Bitnet. Once deployed, your BTS20 token will be accessible on the Bitnet blockchain, and you can start interacting with it.
