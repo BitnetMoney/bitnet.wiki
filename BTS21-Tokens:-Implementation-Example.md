@@ -12,20 +12,25 @@ The BTS21 token standard is an extension of the BTS20 standard with enhanced fun
 
 ## Step 2: Import the BTS21 Standard
 
-1. At the top of your contract file, import the BTS21 standard:
+1. Declare the SPDX License, compiler version, and import the BTS21 standard:
 
 ```solidity
+// SPDX-License-Identifier: MIT
+
+pragma solidity ^0.8.18;
+
+// Import the BTS21 standard from Bitnet's GitHub repository
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/bts21/bts21.sol";
 ```
 
 ## Step 3: Implement Your Mintable Token Contract
 
-1. Inherit from the `BTS21` contract and provide the necessary parameters in the constructor:
+1. Inherit from the `BTS21` contract and provide the necessary parameters to the constructor:
 
 ```solidity
 // SPDX-License-Identifier: MIT
 
-pragma solidity ^0.8.21;
+pragma solidity ^0.8.18;
 
 // Import the BTS21 standard from Bitnet's GitHub repository
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/bts21/bts21.sol";
