@@ -9,7 +9,7 @@
 
 ```solidity
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.21;
+pragma solidity ^0.8.18;
 
 // Import the BTSHCE standard from Bitnet's GitHub repository
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/btshce/btshce.sol";
@@ -18,7 +18,8 @@ import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bt
 ### Step 2: Compile and Deploy
 1. Click the "Solidity Compiler" tab on the left.
 2. Select "0.8.21" from the "Compiler" dropdown.
-3. Click the "Compile MyToken.sol" button.
+3. In "Advanced Configurations" enable optimization with 200 runs.
+4. Click the "Compile MyToken.sol" button.
 
 ### Step 3: Deploy to Bitnet
 1. Switch to the "Deploy & Run Transactions" tab.
