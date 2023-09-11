@@ -14,7 +14,7 @@ To create your own BTS20 token, you'll need to write a smart contract using Soli
 Here's a simple example of a BTS20 token contract:
 
 ```solidity
-pragma solidity ^0.8.21;
+pragma solidity ^0.8.18;
 
 import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts20/bts20.sol";
 
