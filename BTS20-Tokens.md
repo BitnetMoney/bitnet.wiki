@@ -16,7 +16,7 @@ Here's a simple example of a BTS20 token contract:
 ```solidity
 pragma solidity ^0.8.18;
 
-import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts20/bts20.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/BTS-20/BTS-20.sol";
 
 contract MyBTS20Token is BTS20 {
     // your smart contract code here
