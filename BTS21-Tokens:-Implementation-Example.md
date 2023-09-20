@@ -20,7 +20,7 @@ The BTS21 token standard is an extension of the BTS20 standard with enhanced fun
 pragma solidity ^0.8.18;
 
 // Import the BTS21 standard from Bitnet's GitHub repository
-import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/bts21/bts21.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/BTS-21/BTS-21.sol";
 ```
 
 ## Step 3: Implement Your Mintable Token Contract
