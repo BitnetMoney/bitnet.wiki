@@ -15,7 +15,7 @@ Here's a simplified example of a BTS1155 token contract:
 ```solidity
 pragma solidity ^0.8.21;
 
-import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts1155/bts1155.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/BTS-1155/BTS-1155.sol";
 
 contract MyBTS1155Token is BTS1155 {
     constructor() BTS1155("MyMFT") {
