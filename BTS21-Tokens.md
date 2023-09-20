@@ -73,7 +73,7 @@ BTS21 offers ownership management functions that grant token creators greater fl
 To integrate the BTS21 token standard into your smart contracts, follow these steps:
 
 ```solidity
-import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts21/bts21.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/BTS-21/BTS-21.sol";
 ```
 
 Inherit from the BTS21 contract in your contract's inheritance list:
