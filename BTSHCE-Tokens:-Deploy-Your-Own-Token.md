@@ -12,7 +12,7 @@
 pragma solidity ^0.8.18;
 
 // Import the BTSHCE standard from Bitnet's GitHub repository
-import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/btshce/btshce.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/BTS-HCE/BTS-HCE.sol";
 ```
 
 ### Step 2: Compile and Deploy
