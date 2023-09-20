@@ -15,7 +15,7 @@ Here's a simplified example of a BTS721 token contract:
 ```solidity
 pragma solidity ^0.8.18;
 
-import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts721/bts721.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/BTS-721/BTS-721.sol";
 
 contract MyBTS721Token is BTS721 {
     constructor() BTS721("MyNFT", "MNFT") {
