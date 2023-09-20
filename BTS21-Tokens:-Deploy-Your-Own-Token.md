@@ -12,7 +12,7 @@
 pragma solidity ^0.8.18;
 
 // Import the BTS21 standard from Bitnet's GitHub repository
-import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/bts21/bts21.sol";
+import "https://raw.githubusercontent.com/BitnetMoney/contract-standards/main/BTS-21/BTS-21.sol";
 ```
 
 ### Step 2: Compile and Deploy
